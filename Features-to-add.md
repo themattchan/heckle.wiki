@@ -4,4 +4,5 @@
 - purescript support?
 - separate heckle binary / configuration / site output directory
 - recompile changed files only
+- literate blogging in literate haskell / racket scribble / coqdoc
 - routing
