@@ -3,4 +3,5 @@
 - template DSL
 - purescript support?
 - separate heckle binary / configuration / site output directory
+- recompile changed files only
 - routing
